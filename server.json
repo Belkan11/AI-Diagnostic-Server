@@ -1,0 +1,9 @@
+{
+  "status": "offline",
+  "serverId": "belkin-main",
+  "endpoint": "",
+  "port": 8787,
+  "token": "",
+  "updatedAt": "",
+  "message": "Update this file from the Belkin admin server when the host is online."
+}
